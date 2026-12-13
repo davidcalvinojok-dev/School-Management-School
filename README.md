@@ -2,6 +2,19 @@
 
 Backend for the School Management System. The API uses Node.js 20+, Express, and MySQL/MariaDB (XAMPP).
 
+## System overview
+
+This repository contains the school management REST API and its Expo/React Native mobile app in [`mobile/`](./mobile). The API handles account registration and sign-in, role-based access, profiles, and school data; the mobile app provides separate workspaces for administrators, teachers, and students.
+
+The main workflows include:
+
+- **Administrators and teachers:** dashboards, attendance, marks, timetable, notices, and student lookups.
+- **Students:** personal dashboards, attendance, timetable, results, notices, and fee records.
+- **Enrollment and fees:** curriculum-based subject selection, academic-year enrollment history, partial or full tuition payments, and exam registration after full payment, with printable proof.
+- **Account security:** role-specific registration checks, hashed passwords, signed-in API access, and sign-in history that stores only the user ID and timestamp.
+
+MySQL/MariaDB stores accounts and enrollment-related records; `school_management_schema.sql` creates the database tables. Some dashboard, timetable, attendance, results, and notice content is currently demonstration data rather than live school records.
+
 ## Setup
 
 1. Install Node.js 20 or newer and start **Apache** and **MySQL** in the XAMPP Control Panel.
