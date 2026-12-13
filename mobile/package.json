@@ -1,0 +1,51 @@
+{
+  "name": "school-management-mobile",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo-google-fonts/poppins": "^0.4.1",
+    "@expo/metro-runtime": "58.0.3",
+    "@expo/ui": "58.0.3",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-community/netinfo": "12.0.1",
+    "@tanstack/react-query": "^5.104.5",
+    "axios": "^1.20.0",
+    "eslint-config-expo": "58.0.2",
+    "expo": "58.0.0-preview.3",
+    "expo-constants": "58.0.3",
+    "expo-font": "58.0.1",
+    "expo-linking": "58.0.3",
+    "expo-print": "58.0.3",
+    "expo-router": "58.0.4",
+    "expo-secure-store": "58.0.0",
+    "expo-splash-screen": "58.0.1",
+    "expo-status-bar": "58.0.1",
+    "expo-symbols": "58.0.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-native": "0.88.0-rc.0",
+    "react-native-safe-area-context": "5.10.0",
+    "react-native-screens": "4.28.0",
+    "react-native-web": "^0.21.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.0",
+    "eslint": "^9.39.5",
+    "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "@expo/cli": "58.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node scripts/patch-react-native-exports.js"
+  },
+  "private": true
+}

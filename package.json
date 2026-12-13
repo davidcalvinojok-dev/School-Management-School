@@ -1,0 +1,28 @@
+{
+  "name": "school-management-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for the School Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "mobile:start": "npm --prefix mobile start",
+    "mobile:start-clear": "npm --prefix mobile start -- --clear"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.14.0",
+    "zod": "^3.24.2"
+  }
+}
